@@ -1,0 +1,15 @@
+
+2026-04-20 01:38:34 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-20 01:38:51 [INFO ] [Service.Report] - Виведено список всіх студентів за алфавітом
+2026-04-20 01:39:12 [INFO ] [Service.AccountService] - Акаунт до редагування: Account(login=admin, role=ADMIN)
+2026-04-20 01:39:34 [INFO ] [Service.AccountService] - Відредагований акаунт: Account(login=admin, role=ADMIN)
+2026-04-20 01:39:36 [INFO ] [Service.Main] - Закінчив роботу користувач: Account(login=admin, role=ADMIN)
+2026-04-20 01:39:57 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-20 22:48:45 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-20 22:59:27 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=manager, role=MANAGER)
+2026-04-20 23:02:46 [INFO ] [Service.StudentService] - Створено студента: Student(super=Person{id=1, surname='Бобилда', name='Бобин', fatherName='Бобинович', birthDate=2000-01-01, email='b.bobilda@naukma.edu.ua', number=123456, department=Кафедра мережок}, zalikovaId=1, course=1, group=1, vstupYear=2020, vstupDate=0000-09-01, form=BUDGET, state=STUDYING)
+2026-04-20 23:03:12 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-20 23:08:51 [INFO ] [Service.Report] - Виведено список всіх студентів за алфавітом
+2026-04-20 23:16:30 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-20 23:16:47 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-20 23:16:54 [INFO ] [Service.Report] - Виведено список всіх студентів за алфавітом

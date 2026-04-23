@@ -1,0 +1,15 @@
+2026-04-22 23:01:04 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-22 23:01:10 [INFO ] [Service.Main] - Закінчив роботу користувач: Account(login=admin, role=ADMIN)
+2026-04-22 23:01:34 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-22 23:01:56 [INFO ] [Service.Report] - Виведено список факультетів і їх кафедр
+2026-04-22 23:04:18 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-22 23:04:39 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-22 23:04:47 [INFO ] [Service.Report] - Виведено список факультетів і їх кафедр
+2026-04-22 23:05:36 [INFO ] [Service.TeacherService] - Видалено викладача: Teacher(super=Person{id=1, surname='Глибовець', name='Андрій', fatherName='Миколайович', birthDate=1980-05-12, email='glyb@ukma.edu', number=123456, department=Кафедра мережок}, posada=Декан, stupin=Доктор, zvanna=Професор, employmentDate=1980-05-12, stavka=6)
+2026-04-22 23:05:46 [INFO ] [Service.Report] - Виведено список факультетів і їх кафедр
+2026-04-22 23:06:12 [INFO ] [Service.Main] - Закінчив роботу користувач: Account(login=admin, role=ADMIN)
+2026-04-22 23:09:00 [INFO ] [Repository.FileStorage] - Дані успішно завантажено з файлу!
+2026-04-22 23:09:08 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-22 23:09:33 [INFO ] [Service.AccountService] - Видалено акаунт: Account(login=admin, role=ADMIN)
+2026-04-22 23:10:10 [INFO ] [Service.Search] - Шукано викладача за ПІБ Малецький Олександр Вікторович
+2026-04-22 23:10:17 [INFO ] [Service.Main] - Закінчив роботу користувач: Account(login=admin, role=ADMIN)

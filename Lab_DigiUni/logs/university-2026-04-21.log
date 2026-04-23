@@ -1,0 +1,21 @@
+2026-04-21 00:20:57 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-21 00:22:03 [INFO ] [Service.StudentService] - Створено студента: Student(super=Person{id=3, surname='Бобилда', name='Бобин', fatherName='Бобинович', birthDate=2000-01-01, email='b.bobin@ukma.edu.ua', number=123321, department=Кафедра мережок}, zalikovaId=3, course=1, group=1, vstupYear=2025, vstupDate=2025-09-01, form=BUDGET, state=STUDYING)
+2026-04-21 00:22:07 [INFO ] [Service.Main] - Закінчив роботу користувач: Account(login=admin, role=ADMIN)
+2026-04-21 00:22:16 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-21 00:22:27 [INFO ] [Service.Main] - Закінчив роботу користувач: Account(login=admin, role=ADMIN)
+2026-04-21 00:22:37 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-21 00:22:39 [INFO ] [Service.Report] - Виведено список всіх студентів за алфавітом
+2026-04-21 00:23:07 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-21 00:23:11 [INFO ] [Service.Report] - Виведено список всіх студентів за алфавітом
+2026-04-21 00:25:27 [INFO ] [Service.Report] - Виведено список факультетів і їх кафедр
+2026-04-21 00:26:53 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-21 00:27:00 [INFO ] [Service.Report] - Виведено список факультетів і їх кафедр
+2026-04-21 00:27:49 [INFO ] [Service.StudentService] - Cтудент до редагування: Student(super=Person{id=3, surname='Бобилда', name='Бобин', fatherName='Бобинович', birthDate=2000-01-01, email='b.bobin@ukma.edu.ua', number=123321, department=Кафедра мережок}, zalikovaId=3, course=1, group=1, vstupYear=2025, vstupDate=2025-09-01, form=BUDGET, state=STUDYING)
+2026-04-21 00:28:12 [INFO ] [Service.StudentService] - Відредагований студент: Student(super=Person{id=3, surname='Бобилда', name='Бобин', fatherName='Бобинович', birthDate=2000-01-01, email='b.bobin@ukma.edu.ua', number=123321, department=Кафедра математики}, zalikovaId=3, course=1, group=1, vstupYear=2025, vstupDate=2025-09-01, form=BUDGET, state=STUDYING)
+2026-04-21 00:28:33 [INFO ] [Service.StudentService] - Cтудент до редагування: Student(super=Person{id=2, surname='Малецький', name='Олександр', fatherName='Вікторович', birthDate=2008-09-01, email='o.maletskyi@ukma.edu', number=1234567, department=Кафедра мережок}, zalikovaId=2, course=1, group=5, vstupYear=2025, vstupDate=2025-09-01, form=BUDGET, state=STUDYING)
+2026-04-21 00:29:03 [INFO ] [Service.StudentService] - Відредагований студент: Student(super=Person{id=2, surname='Немалецький', name='Неолександр', fatherName='Невікторович', birthDate=2008-09-01, email='o.maletskyi@ukma.edu', number=1234567, department=Кафедра мережок}, zalikovaId=2, course=1, group=5, vstupYear=2025, vstupDate=2025-09-01, form=BUDGET, state=STUDYING)
+2026-04-21 00:29:25 [INFO ] [Service.Main] - Авторизувався користувач: Account(login=admin, role=ADMIN)
+2026-04-21 00:29:34 [INFO ] [Service.Report] - Виведено список акаунтів
+2026-04-21 00:29:42 [INFO ] [Service.Report] - Виведено список факультетів і їх кафедр
+2026-04-21 00:30:21 [INFO ] [Service.Report] - Виведено список всіх студентів за алфавітом
+2026-04-21 00:31:12 [INFO ] [Service.Main] - Закінчив роботу користувач: Account(login=admin, role=ADMIN)
